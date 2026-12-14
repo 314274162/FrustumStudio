@@ -1,0 +1,141 @@
+{
+  "title": "参考图重建 · 石廊",
+  "size": [
+    1280,
+    720
+  ],
+  "summary": "An open limestone portico beside a cyan sea, terracotta path and soft afternoon sunlight.",
+  "camera": {
+    "p": [
+      0,
+      -6,
+      1.55
+    ],
+    "mm": 33,
+    "pitch": 2
+  },
+  "objects": [
+    {
+      "name": "平台",
+      "caption": "Pale paving under the colonnade.",
+      "p": [
+        0,
+        2,
+        -0.1
+      ],
+      "d": [
+        14,
+        13,
+        0.2
+      ],
+      "color": "#d7c5a6"
+    },
+    {
+      "name": "海",
+      "caption": "Blue water beyond the terrace.",
+      "p": [
+        0,
+        14,
+        -0.3
+      ],
+      "d": [
+        42,
+        14,
+        0.1
+      ],
+      "color": "#78b6c6"
+    },
+    {
+      "name": "石廊",
+      "role": "lead",
+      "caption": "Two warm limestone columns and one lintel.",
+      "parts": [
+        {
+          "kind": "cylinder",
+          "bbox": [
+            300,
+            82,
+            378,
+            668
+          ],
+          "depth": 7,
+          "thickness": 0.46,
+          "align": false
+        },
+        {
+          "kind": "cylinder",
+          "bbox": [
+            902,
+            82,
+            980,
+            668
+          ],
+          "depth": 7,
+          "thickness": 0.46,
+          "align": false
+        },
+        {
+          "bbox": [
+            211,
+            0,
+            1069,
+            84
+          ],
+          "depth": 7,
+          "thickness": 0.74,
+          "align": false
+        }
+      ]
+    },
+    {
+      "name": "步道",
+      "caption": "A terracotta walkway reaching into the distance.",
+      "p": [
+        0,
+        2,
+        0.012
+      ],
+      "d": [
+        2.42,
+        11,
+        0.024
+      ],
+      "color": "#b97657"
+    },
+    {
+      "name": "绿植",
+      "caption": "A compact green topiary in a clay pot.",
+      "parts": [
+        {
+          "kind": "cylinder",
+          "p": [
+            -1.37,
+            0.33,
+            0.25
+          ],
+          "d": [
+            0.66,
+            0.66,
+            0.5
+          ],
+          "color": "#c67f54"
+        },
+        {
+          "kind": "sphere",
+          "p": [
+            -1.37,
+            0.33,
+            0.75
+          ],
+          "d": [
+            0.88,
+            0.88,
+            0.86
+          ],
+          "color": "#80995f"
+        }
+      ]
+    }
+  ],
+  "image": "../Input/Reference.png"
+}

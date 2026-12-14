@@ -1,0 +1,6 @@
+/runtime/
+/Output/
+/Work/
+*.blend1
+__pycache__/
+*.zip

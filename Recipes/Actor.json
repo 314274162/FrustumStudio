@@ -1,0 +1,12 @@
+{
+  "name": "行人",
+  "pose": "lib_walk",
+  "cm": 173,
+  "facing": 155,
+  "at": [
+    0.56,
+    -0.55,
+    0.026
+  ],
+  "caption": "An adult traveller in an ochre linen coat walking toward the foreground."
+}
