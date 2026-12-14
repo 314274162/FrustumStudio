@@ -1,0 +1,556 @@
+{
+  "last_node_id": 36,
+  "last_link_id": 12,
+  "nodes": [
+    {
+      "id": 10,
+      "type": "UNETLoader",
+      "pos": [
+        10,
+        90
+      ],
+      "size": [
+        310,
+        100
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            1
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "UNETLoader"
+      },
+      "widgets_values": [
+        "moss_image_sft_int8_convrot.safetensors",
+        "default"
+      ]
+    },
+    {
+      "id": 1,
+      "type": "CLIPLoader",
+      "pos": [
+        10,
+        300
+      ],
+      "size": [
+        310,
+        130
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            2,
+            5
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPLoader"
+      },
+      "widgets_values": [
+        "qwen3.5_9b_w4a8_gptq.safetensors",
+        "moss_image",
+        "default"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "VAELoader",
+      "pos": [
+        10,
+        820
+      ],
+      "size": [
+        310,
+        85
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            11
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAELoader"
+      },
+      "widgets_values": [
+        "flux2-vae_small.safetensors"
+      ]
+    },
+    {
+      "id": 20,
+      "type": "EmptyLatentImage",
+      "pos": [
+        805,
+        750
+      ],
+      "size": [
+        310,
+        120
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            9
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "EmptyLatentImage"
+      },
+      "widgets_values": [
+        1536,
+        864,
+        1
+      ]
+    },
+    {
+      "id": 36,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        345,
+        300
+      ],
+      "size": [
+        415,
+        595
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            3
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
+      "widgets_values": [
+        "{\"summary\":{\"canvas\":\"single\",\"caption\":\"Wide blue hour view of a small isolated riverside inn miniature in the upper left, seen steeply from above. Its full silhouette fits in the left half of the landscape. Broad quiet river and woodland surround it, extending across the right and foreground.\"},\"items\":[{\"label\":\"object\",\"caption\":\"A compact single medieval inn diorama, stone tower on the left, timber lodge above the open court and a round cutaway banquet room at the right end. All buildings are parts of this miniature.\",\"bbox\":[-419,-486,149,105]},{\"label\":\"object\",\"caption\":\"Tall round stone tower.\",\"bbox\":[-419,-387,-206,-261]},{\"label\":\"object\",\"caption\":\"Low round stone bastion.\",\"bbox\":[-131,-478,0,-334]},{\"label\":\"object\",\"caption\":\"Cream half timbered lodge, slate roof.\",\"bbox\":[-319,-236,-153,-61]},{\"label\":\"object\",\"caption\":\"Gatehouse.\",\"bbox\":[-73,-316,86,-157]},{\"label\":\"object\",\"caption\":\"Eastern perimeter wall.\",\"bbox\":[-290,-91,-65,105]},{\"label\":\"object\",\"caption\":\"Round open banquet room.\",\"bbox\":[-128,-74,148,104]},{\"label\":\"object\",\"caption\":\"Oak feast table with candles on red carpet.\",\"bbox\":[-4,-39,59,39]},{\"label\":\"object\",\"caption\":\"Bright orange courtyard campfire.\",\"bbox\":[-155,-238,-117,-202]},{\"label\":\"object\",\"caption\":\"Green courtyard oak.\",\"bbox\":[-206,-345,-79,-225]},{\"label\":\"object\",\"caption\":\"Full camera view: the entire 1536 x 864 scene from edge to edge, including all surrounding space. Keep every subject at its supplied position and size inside this view. Preserve the background beyond the subjects, without zooming or recentering. No visible border.\",\"bbox\":[-432,-768,432,768]}],\"bbox_coord_space\":\"abs_centralized\",\"bbox_format\":\"yxyx\"}"
+      ],
+      "title": "在此粘贴完整 MOSS JSON · 原文直传"
+    },
+    {
+      "id": 33,
+      "type": "LoraLoader",
+      "pos": [
+        410,
+        60
+      ],
+      "size": [
+        320,
+        160
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 1
+        },
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 2
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            6
+          ],
+          "slot_index": 0
+        },
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            4
+          ],
+          "slot_index": 1
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoraLoader"
+      },
+      "widgets_values": [
+        "skimpy_slider_moss_NW.safetensors",
+        1.5,
+        1
+      ]
+    },
+    {
+      "id": 29,
+      "type": "CLIPTextEncode",
+      "pos": [
+        820,
+        245
+      ],
+      "size": [
+        300,
+        175
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "text",
+          "type": "STRING",
+          "link": 3,
+          "widget": {
+            "name": "text"
+          }
+        },
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            7
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "widgets_values": [
+        ""
+      ],
+      "title": "正向编码 · 由左侧文本节点供词"
+    },
+    {
+      "id": 30,
+      "type": "CLIPTextEncode",
+      "pos": [
+        820,
+        495
+      ],
+      "size": [
+        300,
+        160
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 5
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            8
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "widgets_values": [
+        ""
+      ]
+    },
+    {
+      "id": 8,
+      "type": "KSampler",
+      "pos": [
+        1200,
+        150
+      ],
+      "size": [
+        310,
+        460
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 6
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 7
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 8
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 9
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            10
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "KSampler"
+      },
+      "widgets_values": [
+        300541580054208,
+        "fixed",
+        25,
+        2.5,
+        "er_sde",
+        "simple",
+        1
+      ],
+      "title": "固定种子 · 单次采样"
+    },
+    {
+      "id": 15,
+      "type": "VAEDecode",
+      "pos": [
+        1550,
+        100
+      ],
+      "size": [
+        230,
+        80
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 10
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 11
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            12
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAEDecode"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 16,
+      "type": "PreviewImage",
+      "pos": [
+        1540,
+        240
+      ],
+      "size": [
+        590,
+        430
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 12
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": [],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "PreviewImage"
+      },
+      "widgets_values": []
+    }
+  ],
+  "links": [
+    [
+      1,
+      10,
+      0,
+      33,
+      0,
+      "MODEL"
+    ],
+    [
+      2,
+      1,
+      0,
+      33,
+      1,
+      "CLIP"
+    ],
+    [
+      3,
+      36,
+      0,
+      29,
+      0,
+      "STRING"
+    ],
+    [
+      4,
+      33,
+      1,
+      29,
+      1,
+      "CLIP"
+    ],
+    [
+      5,
+      1,
+      0,
+      30,
+      0,
+      "CLIP"
+    ],
+    [
+      6,
+      33,
+      0,
+      8,
+      0,
+      "MODEL"
+    ],
+    [
+      7,
+      29,
+      0,
+      8,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      8,
+      30,
+      0,
+      8,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      9,
+      20,
+      0,
+      8,
+      3,
+      "LATENT"
+    ],
+    [
+      10,
+      8,
+      0,
+      15,
+      0,
+      "LATENT"
+    ],
+    [
+      11,
+      4,
+      0,
+      15,
+      1,
+      "VAE"
+    ],
+    [
+      12,
+      15,
+      0,
+      16,
+      0,
+      "IMAGE"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.62,
+      "offset": [
+        30,
+        55
+      ]
+    }
+  },
+  "version": 0.4
+}

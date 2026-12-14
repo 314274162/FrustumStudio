@@ -1,0 +1,120 @@
+{
+  "summary": {
+    "canvas": "single",
+    "caption": "Wide blue hour view of a small isolated riverside inn miniature in the upper left, seen steeply from above. Its full silhouette fits in the left half of the landscape. Broad quiet river and woodland surround it, extending across the right and foreground."
+  },
+  "items": [
+    {
+      "label": "object",
+      "caption": "A compact single medieval inn diorama, stone tower on the left, timber lodge above the open court and a round cutaway banquet room at the right end. All buildings are parts of this miniature.",
+      "bbox": [
+        -419,
+        -486,
+        149,
+        105
+      ]
+    },
+    {
+      "label": "object",
+      "caption": "Tall round stone tower.",
+      "bbox": [
+        -419,
+        -387,
+        -206,
+        -261
+      ]
+    },
+    {
+      "label": "object",
+      "caption": "Low round stone bastion.",
+      "bbox": [
+        -131,
+        -478,
+        0,
+        -334
+      ]
+    },
+    {
+      "label": "object",
+      "caption": "Cream half timbered lodge, slate roof.",
+      "bbox": [
+        -319,
+        -236,
+        -153,
+        -61
+      ]
+    },
+    {
+      "label": "object",
+      "caption": "Gatehouse.",
+      "bbox": [
+        -73,
+        -316,
+        86,
+        -157
+      ]
+    },
+    {
+      "label": "object",
+      "caption": "Eastern perimeter wall.",
+      "bbox": [
+        -290,
+        -91,
+        -65,
+        105
+      ]
+    },
+    {
+      "label": "object",
+      "caption": "Round open banquet room.",
+      "bbox": [
+        -128,
+        -74,
+        148,
+        104
+      ]
+    },
+    {
+      "label": "object",
+      "caption": "Oak feast table with candles on red carpet.",
+      "bbox": [
+        -4,
+        -39,
+        59,
+        39
+      ]
+    },
+    {
+      "label": "object",
+      "caption": "Bright orange courtyard campfire.",
+      "bbox": [
+        -155,
+        -238,
+        -117,
+        -202
+      ]
+    },
+    {
+      "label": "object",
+      "caption": "Green courtyard oak.",
+      "bbox": [
+        -206,
+        -345,
+        -79,
+        -225
+      ]
+    },
+    {
+      "label": "object",
+      "caption": "Full camera view: the entire 1536 x 864 scene from edge to edge, including all surrounding space. Keep every subject at its supplied position and size inside this view. Preserve the background beyond the subjects, without zooming or recentering. No visible border.",
+      "bbox": [
+        -432,
+        -768,
+        432,
+        768
+      ]
+    }
+  ],
+  "bbox_coord_space": "abs_centralized",
+  "bbox_format": "yxyx"
+}
