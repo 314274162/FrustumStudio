@@ -1,4 +1,9 @@
-# Frustum Studio 0.1.2
+# Frustum Studio 0.1.3
+
+## 外置 AI 实时控制桥
+
+普通使用 StartStudio.cmd，不自动授权。需允许本机外置 AI 控制新页面时使用 StartAgent.cmd；已有编辑页面请点「允许本机控制」。不内置模型，不要求 API Key。请先阅读 [AI 操作手册](AI_GUIDE.md)。本机有权读取 Work 的程序可在授权期间操作编辑器，不要在不可信环境启用。
+
 
 ## 直接读取 Blender（无需 AI）
 完整解压后双击 StartStudio.cmd，保持启动窗口开启。场景库上方点「打开 Blender」，或将可信 .blend 拖到该栏。纯 HTML 无法启动本机 Blender。转换在本地 127.0.0.1 完成，不修改源文件。可切回原工程；导入结果请另存 .project。以后可以直接用离线 HTML 读取该包。未提交的修改请先保存。

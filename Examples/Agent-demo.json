@@ -1,0 +1,50 @@
+[
+  {
+    "action": "state"
+  },
+  {
+    "action": "scene.clone",
+    "revision": "$prev"
+  },
+  {
+    "action": "checkpoint",
+    "revision": "$prev"
+  },
+  {
+    "action": "batch",
+    "revision": "$prev",
+    "params": {
+      "steps": [
+        {
+          "action": "camera.set",
+          "params": {
+            "roll": -8
+          }
+        },
+        {
+          "action": "framing.set",
+          "params": {
+            "enabled": true,
+            "limit": 8
+          }
+        }
+      ]
+    }
+  },
+  {
+    "action": "probe",
+    "revision": "$prev"
+  },
+  {
+    "action": "preview",
+    "revision": "$prev"
+  },
+  {
+    "action": "compile",
+    "revision": "$prev"
+  },
+  {
+    "action": "save",
+    "revision": "$prev"
+  }
+]
